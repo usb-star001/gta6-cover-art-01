@@ -4,6 +4,10 @@
 [![rank](https://make.fun/badge/gta6-cover-art-01/usb-star001/gta6-cover-art-01/rank.svg)](https://make.fun/bounty/gta6-cover-art-01)
 [![reward](https://make.fun/badge/gta6-cover-art-01/usb-star001/gta6-cover-art-01/reward.svg)](https://make.fun/bounty/gta6-cover-art-01)
 
+**[▶ Open Neon Sunset Studio in your browser](https://usb-star001.github.io/gta6-cover-art-01/)** — no install, works on phone and desktop.
+
+[![Neon Sunset Studio cover](screenshots/1-cover.jpg)](https://usb-star001.github.io/gta6-cover-art-01/)
+
 An offline web app that turns your photos and a caption into GTA-style cover art: a multi-panel poster with bold caption lettering and a Vice City sunset or neon colour grade, exported as a PNG to share.
 
 - **Your photos** — upload up to 3, one per panel, or use the built-in procedurally drawn sunset scenes. Click a panel to pick its photo, zoom, and pan (or drag on the preview).
